@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/sainidev1211/pro.-D/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sainidev1211/pro.-D/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1202-smallest-string-with-swaps](https://github.com/sainidev1211/pro.-D/tree/master/1202-smallest-string-with-swaps) |
+| [3983-subsequence-after-one-replacement](https://github.com/sainidev1211/pro.-D/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sainidev1211/pro.-D/tree/master/0234-palindrome-linked-list) |
 | [0658-find-k-closest-elements](https://github.com/sainidev1211/pro.-D/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/sainidev1211/pro.-D/tree/master/0680-valid-palindrome-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/sainidev1211/pro.-D/tree/master/3983-subsequence-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
